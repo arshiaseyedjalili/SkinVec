@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkinVec — Modular Multi-Spectral Edge-AI Dermatology Platform</title>
+  <style>
+    :root {
+      --bg: #070d19;
+      --surface: #0f192d;
+      --surface-2: #15233d;
+      --border: #233554;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --teal: #14b8a6;
+      --sky: #38bdf8;
+      --violet: #8b5cf6;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Inter, system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top right, #112240 0%, var(--bg) 52%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+    header {
+      padding: 24px 0;
+      border-bottom: 1px solid rgba(56, 189, 248, 0.15);
+      display: flex; align-items: center; justify-content: space-between;
+      position: sticky; top: 0; background: rgba(7, 13, 25, 0.88); backdrop-filter: blur(12px); z-index: 20;
+    }
+    .brand { font-size: 1.35rem; font-weight: 800; letter-spacing: 0.4px; }
+    .brand span { color: var(--teal); }
+    nav a { color: var(--muted); text-decoration: none; margin-left: 24px; font-size: 0.92rem; font-weight: 500; transition: color 0.2s; }
+    nav a:hover { color: var(--sky); }
+    .hero { padding: 72px 0 48px; display: grid; grid-template-columns: 1.05fr 1fr; gap: 40px; align-items: center; }
+    @media (max-width: 900px) { .hero { grid-template-columns: 1fr; } }
+    .badge {
+      display: inline-block; padding: 6px 14px; border-radius: 999px;
+      background: rgba(20, 184, 166, 0.12); border: 1px solid rgba(20, 184, 166, 0.4);
+      color: #5eead4; font-size: 0.8rem; font-weight: 600; margin-bottom: 18px;
+    }
+    h1 { font-size: clamp(2rem, 3.8vw, 3.15rem); line-height: 1.15; margin-bottom: 18px; font-weight: 800; }
+    h1 .grad { background: linear-gradient(90deg, var(--teal), var(--sky), #a78bfa); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .lead { color: var(--muted); font-size: 1.05rem; margin-bottom: 26px; }
+    .cta-row { display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn {
+      padding: 12px 22px; border-radius: 10px; font-weight: 600; text-decoration: none; font-size: 0.95rem;
+      transition: transform 0.15s, box-shadow 0.2s;
+    }
+    .btn-primary { background: linear-gradient(90deg, var(--teal), var(--sky)); color: #04101d; }
+    .btn-secondary { background: var(--surface-2); color: var(--text); border: 1px solid var(--border); }
+    .btn:hover { transform: translateY(-1px); box-shadow: 0 10px 24px rgba(20, 184, 166, 0.22); }
+    .hero-img { width: 100%; border-radius: 18px; border: 1px solid var(--border); box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55); }
+    section { padding: 56px 0; border-top: 1px solid rgba(35, 53, 84, 0.6); }
+    h2 { font-size: 1.85rem; margin-bottom: 10px; }
+    .sec-sub { color: var(--muted); margin-bottom: 28px; max-width: 780px; }
+    .video-wrap {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 18px;
+      overflow: hidden; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    }
+    video { width: 100%; display: block; background: #000; }
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 22px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+      padding: 22px; transition: border-color 0.2s;
+    }
+    .card:hover { border-color: var(--teal); }
+    .card h3 { font-size: 1.08rem; margin-bottom: 8px; color: #e2e8f0; }
+    .card p { font-size: 0.92rem; color: var(--muted); }
+    .tag { font-size: 0.74rem; font-weight: 700; color: var(--teal); letter-spacing: 0.8px; text-transform: uppercase; margin-bottom: 8px; display: block; }
+    .gallery-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 16px; overflow: hidden;
+    }
+    .gallery-card img { width: 100%; height: 260px; object-fit: cover; display: block; }
+    .gallery-card.tall img { height: 340px; }
+    .gallery-cap { padding: 14px 18px; }
+    .gallery-cap strong { display: block; font-size: 0.96rem; margin-bottom: 4px; }
+    .gallery-cap span { font-size: 0.84rem; color: var(--muted); }
+    .arch-img { width: 100%; border-radius: 16px; border: 1px solid var(--border); background: #070d19; }
+    footer {
+      padding: 36px 0 56px; border-top: 1px solid var(--border); color: var(--muted);
+      font-size: 0.86rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">Skin<span>Vec</span></div>
+      <nav>
+        <a href="#video">Overview Video</a>
+        <a href="#architecture">Edge Architecture</a>
+        <a href="#hardware">Hardware</a>
+        <a href="#lab">Lab Simulation</a>
+        <a href="#cellgemma">CellGemma Bridge</a>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <div>
+        <span class="badge">Modular Multi-Spectral Edge-AI Dermatology Platform</span>
+        <h1>Precision Skin Imaging Meets <span class="grad">Edge AI &amp; Cellular Context</span></h1>
+        <p class="lead">
+          SkinVec pairs a magnetically detachable tri-modal desktop dermatoscope with privacy-preserving clinic-side Edge inference, longitudinal lesion vector tracking, and a translational bridge to Google DeepMind's CellGemma.
+        </p>
+        <div class="cta-row">
+          <a href="#video" class="btn btn-primary">Watch Overview Video</a>
+          <a href="docs/ARCHITECTURE_EDGE_OVERVIEW.md" class="btn btn-secondary">Read Edge Spec</a>
+        </div>
+      </div>
+      <img src="assets/images/hero_station.jpg" alt="SkinVec Desktop Magnetic Dermatoscope Station" class="hero-img" />
+    </div>
+
+    <section id="video">
+      <h2>Platform Introduction Video</h2>
+      <p class="sec-sub">A complete walkthrough of the SkinVec hardware modularity, synchronized tri-modal optics, real-time clinical Edge pipeline, longitudinal tracking, and CellGemma cellular bridge.</p>
+      <div class="video-wrap">
+        <video controls preload="metadata" poster="assets/images/hero_station.jpg">
+          <source src="assets/video/SkinVec_Overview.mp4" type="video/mp4" />
+          Your browser does not support embedded MP4 playback. Open <code>assets/video/SkinVec_Overview.mp4</code> directly.
+        </video>
+      </div>
+    </section>
+
+    <section id="architecture">
+      <h2>Real-Time Clinical Edge-to-Cellular Pipeline</h2>
+      <p class="sec-sub">Designed for clinical reliability and strict data sovereignty: raw patient photography is normalized, quality-gated, and inferred locally on Edge hardware before encrypted longitudinal vectors connect to downstream cellular analytics.</p>
+      <img src="assets/diagrams/skinvec_system_overview.svg" alt="SkinVec System Architecture Diagram" class="arch-img" />
+      <div class="grid-4" style="margin-top: 24px;">
+        <div class="card">
+          <span class="tag">01 · Optics</span>
+          <h3>Tri-Modal Burst</h3>
+          <p>Aligned Non-Polarized, Cross-Polarized, and 365 nm UV-A frames with dock color &amp; scale calibration.</p>
+        </div>
+        <div class="card">
+          <span class="tag">02 · Real Edge</span>
+          <h3>Sub-Second Local QC</h3>
+          <p>On-premise blur/glare rejection, radiometric normalization, calibrated inference, and zero raw PHI cloud leak.</p>
+        </div>
+        <div class="card">
+          <span class="tag">03 · SkinVec Space</span>
+          <h3>Healing Velocity</h3>
+          <p>Tracks longitudinal lesion embeddings relative to the patient's healthy baseline skin across visits.</p>
+        </div>
+        <div class="card" id="cellgemma">
+          <span class="tag" style="color: #a78bfa;">04 · CellGemma</span>
+          <h3>Cellular Pathway Bridge</h3>
+          <p>Maps therapeutic perturbations via Google CellGemma (E4B) and checks concordance with real optical deltas.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="hardware">
+      <h2>Multi-Angle Industrial Design</h2>
+      <p class="sec-sub">Engineered for effortless one-hand magnetic detachment from its weighted desktop calibration dock, switching smoothly between hands-free scanning and full-body handheld dermoscopy.</p>
+      <div class="grid-2">
+        <div class="gallery-card">
+          <img src="assets/images/angle_front.jpg" alt="SkinVec Front Docked View" />
+          <div class="gallery-cap"><strong>Front Docked Elevation</strong><span>Symmetrical optical alignment with integrated recessed color &amp; scale calibration target.</span></div>
+        </div>
+        <div class="gallery-card">
+          <img src="assets/images/angle_side.jpg" alt="SkinVec Side Profile Magnetic Detach" />
+          <div class="gallery-cap"><strong>Side Profile — Magnetic Detachment</strong><span>Articulated friction-hinge arm with self-aligning magnetic collar and spring pogo contacts.</span></div>
+        </div>
+        <div class="gallery-card">
+          <img src="assets/images/angle_rear_top.jpg" alt="SkinVec Rear & Top Calibration Deck" />
+          <div class="gallery-cap"><strong>Rear &amp; Top Deck View</strong><span>Clean USB-C dock interface, magnetic rear camera interface, and flush tactile capture control.</span></div>
+        </div>
+        <div class="gallery-card">
+          <img src="assets/images/clinical_handheld.jpg" alt="SkinVec Detached Handheld Clinical Capture" />
+          <div class="gallery-cap"><strong>Detached Handheld Clinical Capture</strong><span>Single-hand ergonomic grip with swappable sanitary optical hoods for rapid lesion scanning.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="lab">
+      <h2>Laboratory &amp; Clinical Simulations</h2>
+      <p class="sec-sub">Simulated optical bench validation of multi-spectral signal separation and real-time Edge workstation analytics.</p>
+      <div class="grid-2">
+        <div class="gallery-card tall">
+          <img src="assets/images/lab_multispectral_sim.jpg" alt="Tri-Modal Multi-Spectral Optical Simulation" />
+          <div class="gallery-cap"><strong>Tri-Modal Optical Channel Separation</strong><span>Left: Non-Polarized surface relief · Center: Cross-Polarized microvascular &amp; melanin optics · Right: 365 nm UV-A fluorescence.</span></div>
+        </div>
+        <div class="gallery-card tall">
+          <img src="assets/images/lab_edge_workstation.jpg" alt="Biomedical Edge AI Lab Workstation Simulation" />
+          <div class="gallery-cap"><strong>Edge AI &amp; CellGemma Research Workstation</strong><span>Docked SkinVec station driving real-time longitudinal healing curves, latent vector clusters, and cellular pathway heatmaps.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div><strong>SkinVec</strong> · Modular Multi-Spectral Edge-AI Dermatology Platform</div>
+      <div>Proprietary Showcase · All Rights Reserved © 2026 · Clinician-in-the-Loop Research Prototype</div>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 620" width="1280" height="620">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070d19"/>
+      <stop offset="100%" stop-color="#0f1c33"/>
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <style>
+      .title { fill: #f8fafc; font-family: 'Segoe UI', Inter, Arial, sans-serif; font-size: 26px; font-weight: 700; }
+      .sub { fill: #94a3b8; font-family: 'Segoe UI', Inter, Arial, sans-serif; font-size: 14px; }
+      .card { fill: #111c33; stroke: #233554; stroke-width: 1.6; rx: 14; }
+      .card-edge { fill: #0d2236; stroke: #14b8a6; stroke-width: 2; rx: 14; }
+      .card-bio { fill: #171538; stroke: #8b5cf6; stroke-width: 2; rx: 14; }
+      .stage-num { fill: #14b8a6; font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 1.2px; }
+      .stage-num-bio { fill: #a78bfa; font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 1.2px; }
+      .h3 { fill: #f1f5f9; font-family: 'Segoe UI', Arial, sans-serif; font-size: 16px; font-weight: 700; }
+      .body { fill: #cbd5e1; font-family: 'Segoe UI', Arial, sans-serif; font-size: 12.5px; }
+      .pill { fill: #1e293b; stroke: #334155; stroke-width: 1; rx: 6; }
+      .pill-txt { fill: #7dd3fc; font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: 600; }
+      .arrow { stroke: #38bdf8; stroke-width: 2.2; fill: none; }
+      .arrow-loop { stroke: #14b8a6; stroke-width: 1.8; stroke-dasharray: 6 5; fill: none; }
+    </style>
+    <marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#38bdf8"/>
+    </marker>
+    <marker id="ah-teal" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#14b8a6"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="620" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Header Bar -->
+  <text x="44" y="54" class="title">SkinVec — End-to-End Edge-to-Cellular Dermatology Platform</text>
+  <text x="44" y="78" class="sub">High-Level Clinical Architecture Overview  |  Privacy-Preserving Edge Inference  •  Longitudinal Vector Tracking  •  CellGemma Translational Bridge</text>
+  <rect x="44" y="92" width="1192" height="2" fill="url(#tealGrad)" opacity="0.7"/>
+
+  <!-- ZONE BACKGROUNDS -->
+  <rect x="34" y="114" width="600" height="390" rx="18" fill="#0b1829" stroke="#14b8a6" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="8 6"/>
+  <text x="54" y="140" class="stage-num">CLINIC-SIDE REAL-TIME EDGE ZONE (ZERO RAW PHI CLOUD EXPOSURE BY DEFAULT)</text>
+
+  <rect x="656" y="114" width="590" height="390" rx="18" fill="#11132a" stroke="#8b5cf6" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="8 6"/>
+  <text x="676" y="140" class="stage-num-bio">LONGITUDINAL INTELLIGENCE &amp; CELLULAR CONTEXT ZONE</text>
+
+  <!-- STAGE 1: OPTICAL HARDWARE -->
+  <rect x="54" y="160" width="265" height="320" class="card"/>
+  <text x="74" y="188" class="stage-num">01 / OPTICAL ACQUISITION</text>
+  <text x="74" y="214" class="h3">Modular Magnetic Wand</text>
+  <text x="74" y="242" class="body">• Desktop stand + 1-hand</text>
+  <text x="84" y="260" class="body">magnetic detachment</text>
+  <text x="74" y="284" class="body">• Synchronized Tri-Modal Burst:</text>
+  <rect x="74" y="298" width="225" height="26" class="pill"/><text x="86" y="315" class="pill-txt">Non-Polarized Surface Relief</text>
+  <rect x="74" y="330" width="225" height="26" class="pill"/><text x="86" y="347" class="pill-txt">Cross-Polarized Dermal Optics</text>
+  <rect x="74" y="362" width="225" height="26" class="pill"/><text x="86" y="379" class="pill-txt">365nm UV-A Autofluorescence</text>
+  <text x="74" y="414" class="body">• Integrated Dock Calibration</text>
+  <text x="84" y="432" class="body">Pad (Color + Scale Reference)</text>
+  <text x="74" y="458" class="body">• Swappable Sanitary Hoods</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="319" y1="320" x2="347" y2="320" class="arrow" marker-end="url(#ah)"/>
+
+  <!-- STAGE 2: REAL EDGE COMPUTE -->
+  <rect x="352" y="160" width="262" height="320" class="card-edge"/>
+  <text x="372" y="188" class="stage-num">02 / REAL-TIME EDGE ENGINE</text>
+  <text x="372" y="214" class="h3">On-Premise Edge Pipeline</text>
+  <text x="372" y="242" class="body">• Automated Radiometric &amp;</text>
+  <text x="382" y="260" class="body">Color Matrix Normalization</text>
+  <text x="372" y="286" class="body">• Real-Time Optical QC Gate</text>
+  <text x="382" y="304" class="body">(Blur, Glare &amp; Alignment)</text>
+  <text x="372" y="330" class="body">• Proprietary ResNet Backbone</text>
+  <text x="382" y="348" class="body">(Validated Beyond ISIC 2020)</text>
+  <text x="372" y="374" class="body">• Sub-Second Local Inference</text>
+  <text x="382" y="392" class="body">&amp; OOD Uncertainty Flagging</text>
+  <rect x="372" y="416" width="222" height="44" rx="8" fill="#134e4a" stroke="#14b8a6" stroke-width="1.2"/>
+  <text x="386" y="436" class="pill-txt" style="fill:#ccfbf1;">Outputs Encrypted Anonymized</text>
+  <text x="386" y="452" class="pill-txt" style="fill:#ccfbf1;">SkinVec Latent Embedding z(t)</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="614" y1="320" x2="672" y2="320" class="arrow" marker-end="url(#ah)"/>
+
+  <!-- STAGE 3: SKINVEC LONGITUDINAL VECTOR SPACE -->
+  <rect x="676" y="160" width="262" height="320" class="card"/>
+  <text x="696" y="188" class="stage-num">03 / LONGITUDINAL TRACKING</text>
+  <text x="696" y="214" class="h3">SkinVec Trajectory Engine</text>
+  <text x="696" y="242" class="body">• Multi-Visit Embedding Series:</text>
+  <text x="706" y="260" class="body">z(t0) → z(t1) → z(t2)</text>
+  <text x="696" y="286" class="body">• Patient-Normalized Distance</text>
+  <text x="706" y="304" class="body">to Healthy Reference Skin</text>
+  <text x="696" y="330" class="body">• Quantitative Optical Proxies:</text>
+  <text x="706" y="348" class="body">Erythema, Melanin &amp; UV Ratio</text>
+  <text x="696" y="374" class="body">• Healing Velocity &amp; Early</text>
+  <text x="706" y="392" class="body">Non-Responder Detection</text>
+  <rect x="696" y="416" width="222" height="44" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="710" y="436" class="pill-txt">Multi-Disease Clinical Scope</text>
+  <text x="710" y="452" class="pill-txt">Oncology • Inflammatory • Tone-Fair</text>
+
+  <!-- Arrow 3 -> 4 -->
+  <line x1="938" y1="320" x2="966" y2="320" class="arrow" marker-end="url(#ah)"/>
+
+  <!-- STAGE 4: CELLGEMMA + CLINICIAN DASHBOARD -->
+  <rect x="971" y="160" width="256" height="320" class="card-bio"/>
+  <text x="991" y="188" class="stage-num-bio">04 / CELLULAR CONTEXT</text>
+  <text x="991" y="214" class="h3">CellGemma + Dashboard</text>
+  <text x="991" y="242" class="body">• Bridges Optical Phenotype to</text>
+  <text x="1001" y="260" class="body">Google CellGemma (E4B)</text>
+  <text x="991" y="286" class="body">• In-Silico Cellular Pathway</text>
+  <text x="1001" y="304" class="body">&amp; Perturbation Modeling</text>
+  <text x="991" y="330" class="body">• Concordance Verification:</text>
+  <text x="1001" y="348" class="body">Expected Cellular Shift vs.</text>
+  <text x="1001" y="366" class="body">Observed Optical Trajectory</text>
+  <rect x="991" y="392" width="216" height="68" rx="8" fill="#2e1065" stroke="#a78bfa" stroke-width="1.2"/>
+  <text x="1005" y="414" class="pill-txt" style="fill:#e9d5ff;">Clinician-in-the-Loop UI</text>
+  <text x="1005" y="432" class="body" style="font-size:11px;">Decision Support &amp; Audit Trail</text>
+  <text x="1005" y="448" class="body" style="font-size:11px;">(Non-Diagnostic Research Assist)</text>
+
+  <!-- CLOSED-LOOP FEEDBACK BAR AT BOTTOM -->
+  <path d="M 1099 480 L 1099 545 L 483 545 L 483 485" class="arrow-loop" marker-end="url(#ah-teal)"/>
+  <rect x="570" y="528" width="440" height="32" rx="16" fill="#0d2236" stroke="#14b8a6" stroke-width="1.4"/>
+  <text x="594" y="549" class="pill-txt" style="fill:#5eead4;">Clinician Feedback &amp; Biopsy-Confirmed Longitudinal Calibration Loop</text>
+
+  <!-- Footer -->
+  <text x="44" y="596" class="sub">SkinVec Research &amp; Engineering Showcase  •  Proprietary Hardware Optics, Model Weights &amp; Decision Logic Excluded for IP Protection</text>
+</svg>
