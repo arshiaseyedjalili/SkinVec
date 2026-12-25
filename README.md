@@ -2,14 +2,34 @@
 
 <div align="center">
 
-![SkinVec Desktop Station](assets/images/hero_station.jpg)
+<p>
+  <a href="README.md"><img src="https://img.shields.io/badge/LANG-ENGLISH-00FFCC?style=for-the-badge&labelColor=161B22" alt="English Documentation" /></a>
+  <a href="README.fa.md"><img src="https://img.shields.io/badge/مستندات_فارسی-PERSIAN_DOCS-FFB84D?style=for-the-badge&labelColor=161B22" alt="مستندات فارسی SkinVec" /></a>
+  <a href="assets/video/SkinVec_Overview.mp4"><img src="https://img.shields.io/badge/HD_VIDEO-WATCH_MP4-38BDF8?style=for-the-badge&labelColor=161B22" alt="Watch Full HD Overview Video" /></a>
+  <a href="https://arshiaseyedjalili.github.io/SkinVec/"><img src="https://img.shields.io/badge/SHOWCASE-LIVE_WEB-A78BFA?style=for-the-badge&labelColor=161B22" alt="Live Web Showcase" /></a>
+</p>
 
-**Precision Tri-Modal Optical Capture · Real-Time Clinical Edge AI · Longitudinal Vector Tracking · Google CellGemma Cellular Bridge**
+<!-- GOLDEN WORLD RECORD BENCHMARK BANNER -->
+<p>
+  <img src="assets/diagrams/isic2020_gold_record_banner.svg" width="100%" alt="ISIC 2020 — Highest ResNet World Record Benchmark" />
+</p>
 
-[![Status](https://img.shields.io/badge/Stage-Research%20%26%20Clinical%20Prototype-0ea5e9?style=flat-square)](#)
-[![Architecture](https://img.shields.io/badge/Compute-Privacy--First%20Edge%20AI-14b8a6?style=flat-square)](docs/ARCHITECTURE_EDGE_OVERVIEW.md)
-[![Cellular Bridge](https://img.shields.io/badge/Cellular%20Context-Google%20CellGemma%20E4B-8b5cf6?style=flat-square)](docs/CELLULAR_RESPONSE_BRIDGE.md)
-[![License](https://img.shields.io/badge/License-Proprietary%20Showcase-slate?style=flat-square)](LICENSE)
+<!-- INLINE AUTOPLAYING VIDEO SHOWCASE -->
+<a href="assets/video/SkinVec_Overview.mp4" title="Click to Watch Full HD 1280×720 Overview Video with Audio">
+  <img src="assets/video/skinvec_preview.webp" width="100%" alt="SkinVec Platform Animated Video Showcase" />
+</a>
+
+<p>
+  <sub>▲ <strong>Live Preview Loop</strong> — <a href="assets/video/SkinVec_Overview.mp4"><strong>Watch / Download Full HD MP4 (with Audio) ↗</strong></a> &nbsp;·&nbsp; <a href="README.fa.md"><strong>مطالعه مستندات کامل فارسی ↗</strong></a></sub>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/ISIC_2020-Highest_ResNet_Record-F59E0B?style=flat-square&labelColor=161B22" alt="ISIC 2020 Record" />
+  <img src="https://img.shields.io/badge/Optics-Tri--Modal_Spectral_Burst-00FFCC?style=flat-square&labelColor=161B22" alt="Tri-Modal Optics" />
+  <img src="https://img.shields.io/badge/Compute-Privacy--First_Edge_AI-38BDF8?style=flat-square&labelColor=161B22" alt="Real-Time Edge AI" />
+  <img src="https://img.shields.io/badge/Cellular_Bridge-Google_CellGemma_E4B-A78BFA?style=flat-square&labelColor=161B22" alt="Google CellGemma E4B" />
+  <img src="https://img.shields.io/badge/License-Proprietary_Showcase-64748B?style=flat-square&labelColor=161B22" alt="Proprietary Showcase License" />
+</p>
 
 </div>
 
@@ -17,85 +37,107 @@
 
 ## Executive Overview
 
-**SkinVec** is an integrated dermatology imaging and longitudinal tracking platform designed to close the gap between **standardized optical image acquisition**, **real-time clinic-side Edge AI**, and **cellular-level treatment response modeling**.
+**SkinVec** is an end-to-end dermatology imaging, **clinic-side Real-Time Edge AI**, and **longitudinal cellular-response tracking** platform. Built around our internally validated **ResNet backbone surpassing global ISIC 2020 benchmarks**, SkinVec bridges the physical world of standardized multi-spectral dermoscopy with longitudinal vector space modeling (`SkinVec`) and **Google DeepMind's CellGemma (`google/cellgemma-e4b`)**.
 
-Modern dermatology AI models often fail in real clinical practice not because of neural network capacity, but because of **uncontrolled lighting, specular glare, inconsistent focal distances, color drift across visits, and lack of biological treatment context**. SkinVec solves the entire stack end-to-end:
+Rather than treating dermatology AI as an isolated single-image classifier, SkinVec engineers the entire clinical chain:
+1. **Modular Desktop-to-Handheld Optical Station:** Counterweighted desktop calibration dock with an articulated stand and a **one-hand magnetically detachable macro camera wand**.
+2. **Synchronized Sub-Second Tri-Modal Acquisition:** Captures aligned **Non-Polarized**, **Cross-Polarized**, and **365 nm UV-A Fluorescence** views in a single shutter burst under radiometrically locked illumination.
+3. **Real-Time Clinic-Side Edge Engine:** Runs local optical quality gating (sharpness, registration, glare rejection), automated dock ColorChecker normalization, and sub-100 ms calibrated inference—keeping raw patient photography inside the clinic by default.
+4. **Longitudinal Vector Space (`SkinVec`) & Cellular Bridge:** Tracks quantitative **Healing Velocity** relative to each patient's healthy baseline skin across visits and bridges observed optical shifts with **Google CellGemma-E4B** in-silico cellular pathway modeling.
 
-1. **Modular Desktop-to-Handheld Optical Hardware:** A weighted desktop calibration station with an articulated stand and a **magnetically detachable macro imaging wand** that transitions seamlessly between hands-free facial/extremity scanning and single-hand full-body lesion capture.
-2. **Synchronized Tri-Modal Acquisition:** Every capture acquires aligned **Non-Polarized White**, **Cross-Polarized Dermal**, and **365 nm UV-A Autofluorescence** views under radiometrically stabilized illumination.
-3. **Real-Time Clinical Edge Compute:** On-premise optical quality gating, automated color/scale normalization via the integrated dock calibration pad, and sub-second inference—keeping raw patient imagery inside the clinic by default.
-4. **Validated Visual Backbone & Longitudinal Vector Space (`SkinVec`):** Powered by an internally validated ResNet architecture (benchmarked beyond ISIC 2020 state-of-the-art) expanding across neoplastic, inflammatory, and infectious dermatoses across diverse Fitzpatrick skin tones, projecting each lesion into a calibrated **longitudinal vector space** to quantify healing velocity over visits.
-5. **Translational Cellular-Context Bridge (Google CellGemma):** Connects longitudinal phenotypic and optical trajectories with **Google DeepMind's CellGemma (`google/cellgemma-e4b`)** to model expected cellular pathway responses under prescribed therapeutic interventions and surface early non-responder signals in the clinician dashboard.
-
-> **Intellectual Property & Showcase Notice:** This repository is a **public technical & scientific showcase** of the SkinVec platform. Proprietary mechanical CAD blueprints, optical manufacturing specifications, trained model weights, training recipes, decision thresholds, and internal CellGemma adapter implementations are intentionally withheld to protect intellectual property.
+> **Intellectual Property Notice:** This repository is a detailed technical & scientific showcase. Proprietary CAD manufacturing blueprints, exact component BOMs, optical tolerances, trained neural weights, training recipes, and internal CellGemma adapter logic are intentionally withheld.
 
 ---
 
-## Platform Overview Video
+## 1. Detailed Hardware Architecture & Exploded Mechanical Views
 
-Watch the complete introduction covering the SkinVec modular hardware, tri-modal laboratory optics simulation, real Edge inference pipeline, longitudinal vector tracking, and CellGemma cellular bridge:
+### Optical Biophysics, Cross-Polarization & Magnetic Dock Engineering
+![SkinVec Hardware Optical Stack & Magnetic Engineering](assets/diagrams/hardware_optical_stack_detail.svg)
 
-- **HD Presentation Video:** [`assets/video/SkinVec_Overview.mp4`](assets/video/SkinVec_Overview.mp4) *(download or open locally if GitHub preview does not autoplay)*
+### Multi-Angle Exploded Mechanical & Optical Subassemblies
 
----
+Every module in SkinVec is cleanly decoupled across optical, illumination, thermal, control, and docking boundaries for hospital sanitization and rapid clinical servicing:
 
-## System Architecture (Edge-to-Cellular Workflow)
+| Full Desktop Station, Arm & Wand Exploded Assembly | 8-Layer Macro Optical & Cross-Polarized Head Exploded |
+| :---: | :---: |
+| ![Full Station Exploded Assembly](assets/images/exploded_full_station.jpg) | ![8-Layer Optical Head Exploded](assets/images/exploded_optical_head.jpg) |
 
-![SkinVec End-to-End Architecture](assets/diagrams/skinvec_system_overview.svg)
+<div align="center">
+  <img src="assets/images/exploded_handheld_core.jpg" width="76%" alt="Handheld Camera Core Modular Layer Stack Exploded" />
+  <br />
+  <sub><strong>Modular Handheld Camera Core:</strong> Magnetic optical spacer cone → AR contact glass → Orthogonal polarizer & diffuser → 3-Channel LED ring → Low-distortion macro lens & CMOS module → Finned thermal alignment chassis → Clamshell body, battery & controller → Rear magnetic pogo-pin dock plate.</sub>
+</div>
 
-| Layer | Responsibility | Clinical Benefit |
+### Hardware Subsystem Breakdown
+
+| Subsystem | Functional Role | Why It Matters for Clinical AI |
 | :--- | :--- | :--- |
-| **01. Optical Acquisition** | Magnetic desktop/handheld wand with synchronized Non-Polarized, Cross-Polarized, and 365 nm UV-A capture + dock color/scale calibration pad | Eliminates lighting drift, glare artifacts, and scale variation between visits |
-| **02. Real-Time Edge Engine** | Local radiometric normalization, optical QC gating (sharpness, alignment, exposure), sub-second inference, and OOD uncertainty checks | Instant feedback for clinicians with zero raw PHI leaving the clinic by default |
-| **03. SkinVec Trajectory Space** | Maps each multi-spectral capture into a patient-normalized longitudinal embedding relative to healthy reference skin | Quantifies treatment response velocity (`Healing Velocity`) rather than static single-visit labels |
-| **04. Cellular Bridge & Dashboard** | Contextualizes phenotypic & optical shifts with in-silico pathway modeling via Google CellGemma and presents decision support to dermatologists | Flags concordant responders vs. potential early non-responders for clinician review |
-
-Deep-dive documentation:
-- [Real-Time Clinical Edge Architecture (`docs/ARCHITECTURE_EDGE_OVERVIEW.md`)](docs/ARCHITECTURE_EDGE_OVERVIEW.md)
-- [Tri-Modal Multi-Spectral Optics Science (`docs/MULTISPECTRAL_OPTICS_SCIENCE.md`)](docs/MULTISPECTRAL_OPTICS_SCIENCE.md)
-- [Translational Bridge to Google CellGemma (`docs/CELLULAR_RESPONSE_BRIDGE.md`)](docs/CELLULAR_RESPONSE_BRIDGE.md)
-- [Clinical Validation & Multi-Disease Vision (`docs/CLINICAL_VALIDATION_VISION.md`)](docs/CLINICAL_VALIDATION_VISION.md)
+| **Magnetic Optical Spacer Hoods** | Quick-swap contact (AR glass), non-contact (open wound), and high-magnification hoods | Locks fixed working distance so pixel-to-mm scale never drifts across follow-up visits |
+| **Orthogonal Cross-Polarization Stack** | 0° LED linear polarizer paired with 90° lens analyzer + optical baffle isolation | Rejects >99% specular epidermal glare to expose dermal capillary & melanin architecture |
+| **3-Channel Spectral Ring Illumination** | Constant-current flicker-free High-CRI White (Pol & Non-Pol) + 365 nm UV-A LEDs | Acquires 3 complementary biophysical modalities within `< 350 ms` without rolling-shutter banding |
+| **Thermal-Optical Alignment Core** | Rigid machined aluminum chassis linking sensor, lens, and LED ring | Prevents spectral color shift under prolonged clinic use and preserves optical concentricity |
+| **Self-Aligning Magnetic Pogo Dock** | Counterweighted aluminum base, dual friction-hinge arm, magnetic collar & gold pogo pins | Effortless one-hand detachment from hands-free stand mode to full-body handheld scanning |
+| **Recessed Calibration Deck** | Integrated multi-patch matte color reference + precision millimeter ruler on the base | Enables automated per-session Color Matrix (`ΔE00 < 1.0`) and Flat-Field radiometric normalization |
 
 ---
 
-## Industrial Design — Multi-Angle Product Gallery
+## 2. Detailed Software Platform, Real-Time Edge & Clinical Dashboard
 
-The SkinVec imaging unit is engineered for rapid one-hand magnetic detachment, sanitary swappable optical hoods, and repeatable positioning across follow-up visits.
+### Clinician Edge Workspace & CellGemma Concordance UI
+![SkinVec Clinical Software Dashboard & Edge Telemetry](assets/diagrams/software_dashboard_and_edge_detail.svg)
 
-| Front Docked Elevation | Side Profile (Magnetic Detach) |
+### End-to-End Edge-to-Cellular System Architecture
+![SkinVec System Architecture](assets/diagrams/skinvec_system_overview.svg)
+
+### Software Stack & Real-Time Edge Capabilities
+
+| Layer | Core Modules & Real-Time Guarantees | Privacy & Clinical Safety |
+| :--- | :--- | :--- |
+| **Edge Acquisition & Control** | Locked UVC radiometry (manual Exposure/WB/Gain, zero ISP artificial sharpening) + synchronized 3-channel hardware trigger | Eliminates hidden auto-exposure shifts that mask subtle clinical healing |
+| **Real-Time Optical QC Gate** | Live Laplacian sharpness scoring, specular clipping check, and sub-pixel cross-channel alignment verification (`< 150 ms`) | Rejects blurry or misaligned captures before the clinician moves on |
+| **Radiometric Normalization** | Automated per-session Color Matrix calibration from the dock target + flat-field illumination flattening | Standardizes color across Fitzpatrick I–VI skin tones and clinic lighting |
+| **Validated ResNet Backbone** | Internally validated ResNet visual core (surpassing ISIC 2020 benchmarks) + calibrated OOD uncertainty detection | Flags out-of-distribution cases instead of issuing overconfident predictions |
+| **SkinVec Trajectory Engine** | Computes patient-normalized cosine distance `D(t)` from healthy skin reference & longitudinal `Healing Velocity` | Quantifies weekly treatment response objectively across visits (`T0 → T1 → T2`) |
+| **CellGemma-E4B Bridge** | Maps diagnostic context & prescribed perturbations to Google CellGemma residual pathway scores and checks optical concordance | Surfaces early non-responder flags as **in-silico research support** under clinician oversight |
+
+---
+
+## 3. Multi-Angle Product & Laboratory Simulation Gallery
+
+| Hero — Magnetic Detachment | Front Docked Elevation |
 | :---: | :---: |
-| ![Front Docked View](assets/images/angle_front.jpg) | ![Side Profile View](assets/images/angle_side.jpg) |
+| ![Hero Station](assets/images/hero_station.jpg) | ![Front Docked View](assets/images/angle_front.jpg) |
 
-| Rear & Calibration Deck View | Detached Clinical Handheld Workflow |
+| Side Profile (90° Orthographic) | Rear & Calibration Deck View |
 | :---: | :---: |
-| ![Rear Top View](assets/images/angle_rear_top.jpg) | ![Clinical Handheld Use](assets/images/clinical_handheld.jpg) |
+| ![Side Profile](assets/images/angle_side.jpg) | ![Rear Top View](assets/images/angle_rear_top.jpg) |
+
+| Clinical Handheld Scanning | Tri-Modal Multi-Spectral Lab Simulation |
+| :---: | :---: |
+| ![Clinical Handheld](assets/images/clinical_handheld.jpg) | ![Multi-Spectral Simulation](assets/images/lab_multispectral_sim.jpg) |
+
+<div align="center">
+  <img src="assets/images/lab_edge_workstation.jpg" width="90%" alt="Biomedical Edge AI & CellGemma Lab Workstation Simulation" />
+  <br />
+  <sub><strong>Laboratory Workstation Simulation:</strong> Docked SkinVec station driving real-time multi-spectral inspection, longitudinal healing curves, 3D SkinVec latent clusters, and cellular response heatmaps.</sub>
+</div>
 
 ---
 
-## Laboratory & Clinical Simulation Gallery
+## 4. Technical Documentation (English & Persian / فارسی)
 
-### Synchronized Tri-Modal Multi-Spectral Acquisition
-A single shutter event captures three spatially registered physical channels of the same lesion phantom: **(Left)** Non-Polarized epidermal micro-relief, **(Center)** Cross-Polarized subsurface capillary & melanin network with surface glare suppressed, and **(Right)** 365 nm UV-A darkfield fluorescence revealing porphyrin, keratin, and pigment contrast.
-
-![Laboratory Multi-Spectral Simulation](assets/images/lab_multispectral_sim.jpg)
-
-### Edge AI Research & Clinical Workstation Environment
-Simulated laboratory bench integration showing the docked SkinVec optical station linked to an on-premise Edge compute unit and dark-mode clinician analytics dashboard (multi-spectral viewports, longitudinal healing curve, latent SkinVec manifold, and cellular pathway response heatmap).
-
-![Laboratory Edge Workstation Simulation](assets/images/lab_edge_workstation.jpg)
+| English Documentation | مستندات فارسی (Persian Docs) |
+| :--- | :--- |
+| [Real-Time Clinical Edge Architecture](docs/ARCHITECTURE_EDGE_OVERVIEW.md) | [مستندات جامع فارسی (صفحه اصلی فارسی)](README.fa.md) |
+| [Tri-Modal Multi-Spectral Optics Science](docs/MULTISPECTRAL_OPTICS_SCIENCE.md) | [معماری واقعی Edge بالینی و حریم خصوصی](docs/fa/EDGE_ARCHITECTURE_FA.md) |
+| [Translational Bridge to Google CellGemma](docs/CELLULAR_RESPONSE_BRIDGE.md) | [سخت‌افزار ماژولار و فیزیک اپتیک ۳-مودالیتی](docs/fa/OPTICS_AND_HARDWARE_FA.md) |
+| [Clinical Validation & Multi-Disease Vision](docs/CLINICAL_VALIDATION_VISION.md) | [رکورد ISIC 2020، فضای برداری و اتصال به CellGemma](docs/fa/CELLGEMMA_AND_AI_FA.md) |
 
 ---
 
-## Scientific & Clinical Governance
+## Governance & Contact
 
-- **Clinician-in-the-Loop Only:** SkinVec is developed as a quantitative imaging and decision-support research platform. All diagnostic and therapeutic decisions remain strictly under the authority of licensed dermatologists.
-- **Transparent Boundaries of Optical vs. Cellular Inference:** Optical dermoscopy directly measures macroscopic and microvascular/pigmentary tissue reflectance and fluorescence; cellular-level pathway analyses generated through Google CellGemma represent **in-silico transcriptional response modeling** anchored to human skin single-cell reference atlases and verified against observed longitudinal optical biomarkers—not a replacement for histopathology or biopsy.
-- **Privacy by Architecture:** Edge-first execution ensures raw high-resolution clinical imagery can remain entirely on local clinic hardware while only de-identified calibrated embeddings and telemetry synchronize when explicitly authorized.
+- **Clinician-in-the-Loop:** SkinVec is a quantitative imaging and decision-support research prototype; all diagnostic and therapeutic decisions remain solely under licensed dermatologists.
+- **Collaborations & Pilots:** Reach out via GitHub (`@arshiaseyedjalili`) or `seyedjalili.ai@gmail.com`.
 
----
-
-## Contact & Collaboration
-
-For clinical research collaborations, hospital pilot inquiries, or technical partnerships regarding **SkinVec**, please open an issue or reach out via GitHub (`@arshiaseyedjalili`).
-
-*© 2026 SkinVec Project. All Rights Reserved. See [LICENSE](LICENSE).*
+*© 2026 Arshia Seyedjalili / SkinVec Project. All Rights Reserved. See [LICENSE](LICENSE).*
