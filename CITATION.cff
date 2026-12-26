@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "SkinVec: Multi-Spectral Edge-AI Dermatology & Cellular Platform (ISIC 2020 ResNet World Record)"
+message: "If you use this software or research in your work, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: "Seyedjalili"
+    given-names: "Arshia"
+    alias: "ArshiaAi"
+    email: "seyedjalili.ai@gmail.com"
+    affiliation: "University of Tehran / Ayandeh.ai"
+repository-code: "https://github.com/arshiaseyedjalili/SkinVec"
+url: "https://github.com/arshiaseyedjalili/SkinVec"
+abstract: "Tri-modal desktop dermatoscope (Non-Polarized, Cross-Polarized, 365 nm UV-A) paired with clinic-side Edge-AI ResNet inference surpassing global ISIC 2020 benchmarks and longitudinal healing-velocity vectors."
+keywords:
+  - "medical-ai"
+  - "dermatology"
+  - "isic-2020"
+  - "edge-ai"
+  - "explainable-ai"
+  - "resnet"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-26"
