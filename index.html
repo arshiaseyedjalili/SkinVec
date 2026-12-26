@@ -69,13 +69,30 @@
     .gallery-cap span { font-size: 0.84rem; color: var(--muted); }
     .diagram-img { width: 100%; border-radius: 16px; border: 1px solid var(--border); background: #070b14; margin-bottom: 24px; }
     footer { padding: 36px 0 56px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.86rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+
+    :root { --teal:#6de8d6; --sky:#88b7ff; --gold:#ffe19a; --violet:#c6adff; --muted:#b0c5d0; --bg:#07131d; --surface:#102636; --border:#2b4556; }
+    body { font-family: Inter, system-ui, -apple-system, sans-serif; background:radial-gradient(ellipse at 85% 0%,#1b4659 0%,var(--bg) 42%); }
+    .container { max-width:1360px; padding-inline:clamp(16px,4vw,48px); }
+    header { padding-block:16px; background:rgba(7,19,29,.97); }
+    nav { display:flex; flex-wrap:wrap; gap:8px 18px; } nav a { margin:0; padding:7px 0; }
+    .skip-link { position:fixed; top:10px; left:10px; transform:translateY(-180%); background:var(--teal); color:var(--bg); padding:12px 18px; z-index:999; border-radius:8px; }
+    .skip-link:focus { transform:none; } a:focus-visible, video:focus-visible { outline:3px solid var(--gold); outline-offset:4px; }
+    .hero { gap:clamp(20px,4vw,58px); padding:42px 0 56px; } h1 { letter-spacing:-.04em; font-size:clamp(2rem,4vw,3.8rem); } h1 .grad { background-image:linear-gradient(90deg,var(--teal),var(--sky)); }
+    .gold-banner img,.hero-img,.diagram-img,.video-wrap { border-radius:20px; box-shadow:0 12px 45px #0005; }
+    section { scroll-margin-top:135px; padding:clamp(34px,6vw,72px) 0; } h2 { font-size:clamp(1.6rem,3vw,2.4rem); line-height:1.2; }
+    .grid-3 { grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr)); } .grid-2 { grid-template-columns:repeat(auto-fit,minmax(min(100%,336px),1fr)); }
+    .gallery-card { transition:border-color .2s,transform .2s; } .gallery-card:hover { border-color:var(--teal); transform:translateY(-3px); } .gallery-card img { object-fit:contain; height:auto; aspect-ratio:4/3; background:#0a1a23; } .gallery-card.tall img { object-fit:contain; height:auto; aspect-ratio:16/9; }
+    .archive-link { margin:14px 0 0; } .archive-link a { color:var(--teal); text-underline-offset:4px; }
+    @media(max-width:600px){ header{position:static;} .hero{padding-top:22px;} nav{gap:4px 12px;} nav a{font-size:.77rem;} section{scroll-margin-top:12px;} .cta-row a{flex:1 1 100%;text-align:center;} .gold-banner{margin-top:18px;} }
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important;}}
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#overview">Skip to overview</a>
   <div class="container">
     <header>
       <div class="brand">Skin<span>Vec</span></div>
-      <nav>
+      <nav aria-label="Section navigation">
         <a href="#video">HD Video</a>
         <a href="#hardware">Exploded Hardware</a>
         <a href="#software">Software &amp; Edge</a>
@@ -85,15 +102,16 @@
     </header>
 
     <div class="gold-banner">
-      <img src="assets/diagrams/isic2020_gold_record_banner.svg" alt="ISIC 2020 Highest ResNet Record Banner" />
+      <img src="assets/diagrams/isic2020_gold_record_banner.svg" alt="ISIC 2020 author-reported research milestone" />
     </div>
 
+    <main id="overview">
     <div class="hero">
       <div>
-        <span class="badge">Modular Multi-Spectral Edge-AI Dermatology Platform</span>
+        <span class="badge">Research in progress · not a diagnostic tool</span>
         <h1>Precision Optics, <span class="grad">Real Edge AI &amp; Cellular Context</span></h1>
         <p class="lead">
-          SkinVec unites a magnetically detachable tri-modal desktop dermatoscope with privacy-preserving clinic-side Edge inference, longitudinal lesion vector tracking powered by our ISIC 2020 record-breaking ResNet backbone, and a translational bridge to Google DeepMind's CellGemma-E4B.
+          SkinVec explores modular multi-spectral imaging, local edge processing, longitudinal observation and computational cellular context. This is a research-in-progress showcase; performance claims are author-reported and the clinical value of the workflow requires independent validation.
         </p>
         <div class="cta-row">
           <a href="#video" class="btn btn-primary">Watch HD Video</a>
@@ -105,30 +123,31 @@
     </div>
 
     <section id="video">
-      <h2>Platform Overview Video (HD)</h2>
-      <p class="sec-sub">Full audio-visual walkthrough of SkinVec hardware modularity, synchronized tri-modal optics, real-time clinical Edge pipeline, longitudinal vectors, and CellGemma bridge.</p>
+      <h2>Research motion showcase</h2>
+      <p class="sec-sub">An original, silent motion study of the public research concept. The visuals are illustrative; no patient records or clinical evidence are shown.</p>
       <div class="video-wrap">
-        <video controls autoplay muted loop playsinline poster="assets/images/hero_station.jpg">
-          <source src="assets/video/SkinVec_Overview.mp4" type="video/mp4" />
+        <video controls playsinline preload="metadata" poster="assets/video/skinvec-motion-poster.png">
+          <source src="assets/video/SkinVec_Research_Film.mp4" type="video/mp4" />
         </video>
       </div>
+      <p class="archive-link"><a href="assets/video/SkinVec_Overview.mp4">Original overview video ↗</a></p>
     </section>
 
     <section id="hardware">
       <h2>Detailed Hardware Architecture &amp; Exploded Views</h2>
-      <p class="sec-sub">Optical cross-polarization physics, 340 ms synchronized tri-modal burst timing, self-aligning magnetic pogo-pin dock, and multi-angle exploded subassemblies.</p>
+      <p class="sec-sub">Conceptual optical modalities and existing product-design renders. Engineering specifications and human-use safety require independent verification.</p>
       <img src="assets/diagrams/hardware_optical_stack_detail.svg" alt="SkinVec Hardware Optical Stack Detail" class="diagram-img" />
       <div class="grid-3">
         <div class="gallery-card">
-          <img src="assets/images/exploded_full_station.jpg" alt="Exploded Full Station and Arm" />
+          <img loading="lazy" src="assets/images/exploded_full_station.jpg" alt="Exploded Full Station and Arm" />
           <div class="gallery-cap"><strong>Full Station &amp; Articulated Arm Exploded</strong><span>Counterweighted aluminum base, calibration insert, dual-hinge arm, magnetic collar, and camera core.</span></div>
         </div>
         <div class="gallery-card">
-          <img src="assets/images/exploded_optical_head.jpg" alt="8-Layer Optical Head Exploded" />
+          <img loading="lazy" src="assets/images/exploded_optical_head.jpg" alt="8-Layer Optical Head Exploded" />
           <div class="gallery-cap"><strong>8-Layer Optical &amp; Cross-Polarized Head</strong><span>Magnetic hood, AR contact glass, orthogonal polarizers, diffuser, 3-ch LED PCB, macro lens, CMOS &amp; heatsink.</span></div>
         </div>
         <div class="gallery-card">
-          <img src="assets/images/exploded_handheld_core.jpg" alt="Handheld Wand Exploded Core" />
+          <img loading="lazy" src="assets/images/exploded_handheld_core.jpg" alt="Handheld Wand Exploded Core" />
           <div class="gallery-cap"><strong>Modular Handheld Wand Core</strong><span>Serviceable clamshell body, battery &amp; controller module, CNC thermal chassis, and rear magnetic pogo plate.</span></div>
         </div>
       </div>
@@ -136,30 +155,31 @@
 
     <section id="software">
       <h2>Detailed Software Platform, Edge Telemetry &amp; CellGemma Dashboard</h2>
-      <p class="sec-sub">Real-time clinic-side optical QC gating, radiometric normalization, longitudinal Healing Velocity curves, and Google CellGemma-E4B pathway concordance.</p>
+      <p class="sec-sub">Illustrative local processing, observation history and computational cellular context. The dashboard is a design study, not a measured clinical outcome.</p>
       <img src="assets/diagrams/software_dashboard_and_edge_detail.svg" alt="SkinVec Clinical Software Dashboard UI" class="diagram-img" />
       <img src="assets/diagrams/skinvec_system_overview.svg" alt="SkinVec End-to-End Edge-to-Cellular System Architecture" class="diagram-img" />
     </section>
 
     <section id="lab">
       <h2>Multi-Angle Product &amp; Laboratory Simulations</h2>
-      <p class="sec-sub">Standardized optical bench validation and multi-angle clinical industrial design views.</p>
+      <p class="sec-sub">Existing product-design and laboratory simulation imagery; these are illustrative assets, not independent validation evidence.</p>
       <div class="grid-2" style="margin-bottom: 22px;">
         <div class="gallery-card tall">
-          <img src="assets/images/lab_multispectral_sim.jpg" alt="Tri-Modal Multi-Spectral Optical Simulation" />
+          <img loading="lazy" src="assets/images/lab_multispectral_sim.jpg" alt="Tri-Modal Multi-Spectral Optical Simulation" />
           <div class="gallery-cap"><strong>Tri-Modal Channel Separation</strong><span>Non-Polarized epidermal relief · Cross-Polarized dermal capillaries &amp; melanin · 365 nm UV-A fluorescence.</span></div>
         </div>
         <div class="gallery-card tall">
-          <img src="assets/images/lab_edge_workstation.jpg" alt="Biomedical Edge AI Lab Workstation" />
+          <img loading="lazy" src="assets/images/lab_edge_workstation.jpg" alt="Biomedical Edge AI Lab Workstation" />
           <div class="gallery-cap"><strong>Edge AI &amp; CellGemma Research Workstation</strong><span>Docked SkinVec station driving real-time longitudinal healing curves and cellular pathway heatmaps.</span></div>
         </div>
       </div>
       <div class="grid-3">
-        <div class="gallery-card"><img src="assets/images/angle_front.jpg" alt="Front View" /><div class="gallery-cap"><strong>Front Docked Elevation</strong><span>Recessed ColorChecker &amp; millimeter scale calibration bay.</span></div></div>
-        <div class="gallery-card"><img src="assets/images/angle_side.jpg" alt="Side Profile" /><div class="gallery-cap"><strong>Side Profile — Magnetic Detach</strong><span>Friction-hinge arm with self-aligning magnetic pogo collar.</span></div></div>
-        <div class="gallery-card"><img src="assets/images/clinical_handheld.jpg" alt="Clinical Use" /><div class="gallery-cap"><strong>Handheld Clinical Capture</strong><span>Ergonomic single-hand full-body dermoscopy workflow.</span></div></div>
+        <div class="gallery-card"><img loading="lazy" src="assets/images/angle_front.jpg" alt="Front View" /><div class="gallery-cap"><strong>Front Docked Elevation</strong><span>Recessed ColorChecker &amp; millimeter scale calibration bay.</span></div></div>
+        <div class="gallery-card"><img loading="lazy" src="assets/images/angle_side.jpg" alt="Side Profile" /><div class="gallery-cap"><strong>Side Profile — Magnetic Detach</strong><span>Friction-hinge arm with self-aligning magnetic pogo collar.</span></div></div>
+        <div class="gallery-card"><img loading="lazy" src="assets/images/clinical_handheld.jpg" alt="Clinical Use" /><div class="gallery-cap"><strong>Handheld Clinical Capture</strong><span>Ergonomic single-hand full-body dermoscopy workflow.</span></div></div>
       </div>
     </section>
+    </main>
 
     <footer>
       <div><strong>SkinVec</strong> · Modular Multi-Spectral Edge-AI Dermatology Platform</div>
