@@ -2,6 +2,17 @@
 
 <div align="center">
 
+<!-- WATCHTOWER_2026_BRAND -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/skinvec-logo-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/skinvec-logo-light.svg" />
+  <img alt="SkinVec — 2026 Semantic Architectural Logotype" src="./assets/skinvec-logo-dark.svg" width="540" />
+</picture>
+<br />
+<img src="./assets/images/hero_station.jpg" width="100%" alt="SkinVec — Modular Multi-Spectral Edge-AI Dermatology Station" />
+<br />
+
+
 <p>
   <a href="README.md"><img src="https://img.shields.io/badge/LANG-ENGLISH-00FFCC?style=for-the-badge&labelColor=161B22" alt="English Documentation" /></a>
   <a href="README.fa.md"><img src="https://img.shields.io/badge/مستندات_فارسی-PERSIAN_DOCS-FFB84D?style=for-the-badge&labelColor=161B22" alt="مستندات فارسی SkinVec" /></a>
