@@ -54,6 +54,13 @@ Rather than treating dermatology AI as an isolated single-image classifier, Skin
 1. **Modular Desktop-to-Handheld Optical Station:** Counterweighted desktop calibration dock with an articulated stand and a **one-hand magnetically detachable macro camera wand**.
 2. **Synchronized Sub-Second Tri-Modal Acquisition:** Captures aligned **Non-Polarized**, **Cross-Polarized**, and **365 nm UV-A Fluorescence** views in a single shutter burst under radiometrically locked illumination.
 3. **Real-Time Clinic-Side Edge Engine:** Runs local optical quality gating (sharpness, registration, glare rejection), automated dock ColorChecker normalization, and sub-100 ms calibrated inference—keeping raw patient photography inside the clinic by default.
+
+
+---
+
+## Contributing
+
+Contributions are welcome! Start with a [good first issue](https://github.com/arshiaseyedjalili/SkinVec/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22), read [CONTRIBUTING.md](CONTRIBUTING.md), and join [Discussions](https://github.com/arshiaseyedjalili/SkinVec/discussions). Comment on an issue to claim it before opening a pull request.
 4. **Longitudinal Vector Space (`SkinVec`) & Cellular Bridge:** Tracks quantitative **Healing Velocity** relative to each patient's healthy baseline skin across visits and bridges observed optical shifts with **Google CellGemma-E4B** in-silico cellular pathway modeling.
 
 > **Intellectual Property Notice:** This repository is a detailed technical & scientific showcase. Proprietary CAD manufacturing blueprints, exact component BOMs, optical tolerances, trained neural weights, training recipes, and internal CellGemma adapter logic are intentionally withheld.
